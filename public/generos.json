@@ -1,0 +1,12 @@
+[
+  { "id": "1", "name": "Comédia" },
+  { "id": "2", "name": "Ação" },
+  { "id": "3", "name": "Humor" },
+  { "id": "4", "name": "Terror" },
+  { "id": "5", "name": "Romance" },
+  { "id": "6", "name": "Ficção Científica" },
+  { "id": "7", "name": "Animação" },
+  { "id": "8", "name": "Documentário" },
+  { "id": "9", "name": "Aventura" },
+  { "id": "10", "name": "Fantasia" }
+]
